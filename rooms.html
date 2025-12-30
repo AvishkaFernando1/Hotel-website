@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Rooms - Luxury Hotels</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">🏨 Luxury Hotels</a>
+                    
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <span class="hamburger"></span>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html" class="active">Rooms</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html" class="btn-primary">Book Now</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Rooms & Suites</h1>
+            <p>Find the perfect accommodation for your stay</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Rooms</button>
+                <button class="filter-btn" data-filter="standard">Standard</button>
+                <button class="filter-btn" data-filter="suite">Suites</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="rooms-page">
+        <div class="container">
+            <div class="rooms-grid">
+                <div class="room-card" data-category="standard">
+                    <div class="room-image-real">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800" alt="Standard Room">
+                    </div>
+                    <div class="room-content">
+                        <h3>Standard Room</h3>
+                        <p class="room-description">Cozy room perfect for solo travelers or couples</p>
+                        
+                        <div class="room-details">
+                            <span>👥 Up to 2 guests</span>
+                            <span>📐 280 sq ft</span>
+                            <span>🛏️ Double Bed</span>
+                        </div>
+                        
+                        <div class="room-amenities">
+                            <span class="amenity">WiFi</span>
+                            <span class="amenity">TV</span>
+                            <span class="amenity">AC</span>
+                        </div>
+                        
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">$99</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <a href="booking.html" class="btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card" data-category="standard">
+                    <div class="room-image-real">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800" alt="Deluxe Room">
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Room</h3>
+                        <p class="room-description">Comfortable and spacious room with modern amenities</p>
+                        
+                        <div class="room-details">
+                            <span>👥 Up to 2 guests</span>
+                            <span>📐 350 sq ft</span>
+                            <span>🛏️ Queen Bed</span>
+                        </div>
+                        
+                        <div class="room-amenities">
+                            <span class="amenity">WiFi</span>
+                            <span class="amenity">TV</span>
+                            <span class="amenity">Mini Bar</span>
+                            <span class="amenity">AC</span>
+                        </div>
+                        
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">$149</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <a href="booking.html" class="btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card" data-category="suite">
+                    <div class="room-image-real">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800" alt="Executive Suite">
+                    </div>
+                    <div class="room-content">
+                        <h3>Executive Suite</h3>
+                        <p class="room-description">Luxurious suite with separate living area</p>
+                        
+                        <div class="room-details">
+                            <span>👥 Up to 3 guests</span>
+                            <span>📐 600 sq ft</span>
+                            <span>🛏️ King Bed</span>
+                        </div>
+                        
+                        <div class="room-amenities">
+                            <span class="amenity">WiFi</span>
+                            <span class="amenity">TV</span>
+                            <span class="amenity">Kitchen</span>
+                            <span class="amenity">Balcony</span>
+                        </div>
+                        
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">$299</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <a href="booking.html" class="btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card" data-category="suite">
+                    <div class="room-image-real">
+                        <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800" alt="Family Suite">
+                    </div>
+                    <div class="room-content">
+                        <h3>Family Suite</h3>
+                        <p class="room-description">Spacious accommodation perfect for families</p>
+                        
+                        <div class="room-details">
+                            <span>👥 Up to 5 guests</span>
+                            <span>📐 800 sq ft</span>
+                            <span>🛏️ 2 Queen Beds</span>
+                        </div>
+                        
+                        <div class="room-amenities">
+                            <span class="amenity">WiFi</span>
+                            <span class="amenity">TV</span>
+                            <span class="amenity">Kitchen</span>
+                            <span class="amenity">Kids Area</span>
+                        </div>
+                        
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">$399</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <a href="booking.html" class="btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card" data-category="premium">
+                    <div class="room-image-real">
+                        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800" alt="Presidential Suite">
+                    </div>
+                    <div class="room-content">
+                        <h3>Presidential Suite</h3>
+                        <p class="room-description">Ultimate luxury with panoramic city views</p>
+                        
+                        <div class="room-details">
+                            <span>👥 Up to 4 guests</span>
+                            <span>📐 1200 sq ft</span>
+                            <span>🛏️ 2 King Beds</span>
+                        </div>
+                        
+                        <div class="room-amenities">
+                            <span class="amenity">WiFi</span>
+                            <span class="amenity">Smart TV</span>
+                            <span class="amenity">Jacuzzi</span>
+                            <span class="amenity">Butler</span>
+                        </div>
+                        
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">$599</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <a href="booking.html" class="btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card" data-category="premium">
+                    <div class="room-image-real">
+                        <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?w=800" alt="Penthouse Suite">
+                    </div>
+                    <div class="room-content">
+                        <h3>Penthouse Suite</h3>
+                        <p class="room-description">Exclusive penthouse with private terrace</p>
+                        
+                        <div class="room-details">
+                            <span>👥 Up to 6 guests</span>
+                            <span>📐 1500 sq ft</span>
+                            <span>🛏️ 3 King Beds</span>
+                        </div>
+                        
+                        <div class="room-amenities">
+                            <span class="amenity">WiFi</span>
+                            <span class="amenity">Smart TV</span>
+                            <span class="amenity">Private Pool</span>
+                            <span class="amenity">Chef</span>
+                        </div>
+                        
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price">$899</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <a href="booking.html" class="btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Book Your Perfect Room?</h2>
+            <p>Experience luxury and comfort at its finest</p>
+            <a href="booking.html" class="btn-secondary">Book Your Stay Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>🏨 Luxury Hotels</h3>
+                    <p>Experience world-class hospitality and comfort. Your home away from home.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Room Service</li>
+                        <li>Swimming Pool</li>
+                        <li>Spa & Wellness</li>
+                        <li>Restaurant & Bar</li>
+                        <li>Fitness Center</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Luxury Avenue, City</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📧 info@luxuryhotels.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Luxury Hotels. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

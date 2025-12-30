@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Stay - Luxury Hotels</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">🏨 Luxury Hotels</a>
+                    
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <span class="hamburger"></span>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html" class="btn-primary active">Book Now</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Book Your Stay</h1>
+            <p>Just a few steps to your perfect getaway</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-section">
+        <div class="container">
+            <!-- Progress Steps -->
+            <div class="booking-steps">
+                <div class="step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <p>Guest Info</p>
+                </div>
+                <div class="step" data-step="2">
+                    <div class="step-number">2</div>
+                    <p>Booking Details</p>
+                </div>
+                <div class="step" data-step="3">
+                    <div class="step-number">3</div>
+                    <p>Payment</p>
+                </div>
+            </div>
+
+            <!-- Booking Complete Message -->
+            <div id="bookingComplete" class="booking-complete" style="display: none;">
+                <div class="complete-icon">✅</div>
+                <h2>Booking Confirmed!</h2>
+                <p>Thank you for choosing Luxury Hotels. A confirmation email has been sent to <strong id="confirmEmail"></strong></p>
+                
+                <div class="booking-summary">
+                    <h3>Booking Details</h3>
+                    <div id="summaryContent"></div>
+                </div>
+                
+                <a href="index.html" class="btn-primary">Return to Home</a>
+            </div>
+
+            <!-- Booking Form -->
+            <form id="bookingForm" class="booking-form">
+                <!-- Step 1: Guest Information -->
+                <div class="form-step active" data-step="1">
+                    <h2>Guest Information</h2>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="emailBooking">Email Address *</label>
+                            <input type="email" id="emailBooking" name="emailBooking" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phoneBooking">Phone Number *</label>
+                            <input type="tel" id="phoneBooking" name="phoneBooking" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Booking Details -->
+                <div class="form-step" data-step="2">
+                    <h2>Booking Details</h2>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkIn">Check-in Date *</label>
+                            <input type="date" id="checkIn" name="checkIn" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="checkOut">Check-out Date *</label>
+                            <input type="date" id="checkOut" name="checkOut" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="roomType">Room Type *</label>
+                            <select id="roomType" name="roomType" required>
+                                <option value="">Select a room type</option>
+                                <option value="standard" data-price="99">Standard Room - $99/night</option>
+                                <option value="deluxe" data-price="149">Deluxe Room - $149/night</option>
+                                <option value="executive" data-price="299">Executive Suite - $299/night</option>
+                                <option value="family" data-price="399">Family Suite - $399/night</option>
+                                <option value="presidential" data-price="599">Presidential Suite - $599/night</option>
+                                <option value="penthouse" data-price="899">Penthouse Suite - $899/night</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="guests">Number of Guests *</label>
+                            <input type="number" id="guests" name="guests" min="1" max="6" value="1" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="specialRequests">Special Requests</label>
+                        <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Any special requests or requirements..."></textarea>
+                    </div>
+                    
+                    <div id="totalPrice" class="total-price" style="display: none;">
+                        <p>Estimated Total: <strong>$<span id="priceAmount">0</span></strong></p>
+                    </div>
+                </div>
+
+                <!-- Step 3: Payment -->
+                <div class="form-step" data-step="3">
+                    <h2>Payment Information</h2>
+                    
+                    <div class="form-group">
+                        <label for="cardName">Cardholder Name *</label>
+                        <input type="text" id="cardName" name="cardName" placeholder="John Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cardNumber">Card Number *</label>
+                        <input type="text" id="cardNumber" name="cardNumber" maxlength="19" placeholder="1234 5678 9012 3456">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expiryDate">Expiry Date *</label>
+                            <input type="text" id="expiryDate" name="expiryDate" maxlength="5" placeholder="MM/YY">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cvv">CVV *</label>
+                            <input type="text" id="cvv" name="cvv" maxlength="4" placeholder="123">
+                        </div>
+                    </div>
+                    
+                    <div class="booking-summary-box">
+                        <h3>Booking Summary</h3>
+                        <div id="finalSummary"></div>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="form-navigation">
+                    <button type="button" id="prevBtn" class="btn-secondary" style="display: none;">Back</button>
+                    <button type="button" id="nextBtn" class="btn-primary">Continue</button>
+                    <button type="submit" id="submitBtn" class="btn-primary" style="display: none;">Complete Booking</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>🏨 Luxury Hotels</h3>
+                    <p>Experience world-class hospitality and comfort. Your home away from home.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Room Service</li>
+                        <li>Swimming Pool</li>
+                        <li>Spa & Wellness</li>
+                        <li>Restaurant & Bar</li>
+                        <li>Fitness Center</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Luxury Avenue, City</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📧 info@luxuryhotels.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Luxury Hotels. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
